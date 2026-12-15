@@ -90,11 +90,69 @@ output:
                   type: file
             pr-title: Bump metrics-server from ^3.0.0 to 3.13.1 in /helm
             pr-body: |
-                Bumps metrics-server from ^3.0.0 to 3.13.1.
+                Bumps [metrics-server](https://github.com/kubernetes-sigs/metrics-server) from ^3.0.0 to 3.13.1.
+                <details>
+                <summary>Release notes</summary>
+                <p><em>Sourced from <a href="https://github.com/kubernetes-sigs/metrics-server/releases">metrics-server's releases</a>.</em></p>
+                <blockquote>
+                <h2>metrics-server-helm-chart-3.13.1</h2>
+                <h3>Changed</h3>
+                <ul>
+                <li>Update the <em>Metrics Server</em> OCI image to <a href="https://github.com/kubernetes-sigs/metrics-server/releases/tag/v0.8.1"><code>0.8.1</code></a>. (<a href="https://redirect.github.com/kubernetes-sigs/metrics-server/pull/1770">#1770</a>) <em><a href="https://github.com/stevehipwell"><code>@​stevehipwell</code></a></em></li>
+                </ul>
+                <h3>Fixed</h3>
+                <ul>
+                <li>Conditionally render <code>insecureSkipTLSVerify</code> field in APIService template to prevent GitOps sync drift when value is <code>false</code>. (<a href="https://redirect.github.com/kubernetes-sigs/metrics-server/pull/1727">#1727</a>) <em><a href="https://github.com/pawl"><code>@​pawl</code></a></em></li>
+                <li>Do not render annotations as null in APIService template to prevent permanent OutOfSync in ArgoCD. (<a href="https://redirect.github.com/kubernetes-sigs/metrics-server/pull/1752">#1752</a>) <em><a href="https://github.com/Serializator"><code>@​Serializator</code></a></em></li>
+                </ul>
+                <h2>metrics-server-helm-chart-3.13.0</h2>
+                <h3>Added</h3>
+                <ul>
+                <li>Add chart options to secure the connection between Metrics Server and the Kubernetes API Server. (<a href="https://redirect.github.com/kubernetes-sigs/metrics-server/pull/1288">#1288</a>) <em><a href="https://github.com/mkilchhofer"><code>@​mkilchhofer</code></a></em></li>
+                <li>Add <code>unhealthyPodEvictionPolicy</code> to the Metrics Server PDB as a user enabled feature. (<a href="https://redirect.github.com/kubernetes-sigs/metrics-server/pull/1574">#1574</a>) <a href="https://github.com/peterabarr"><code>@​peterabarr</code></a></li>
+                </ul>
+                <h3>Changed</h3>
+                <ul>
+                <li>Update the <em>Addon Resizer</em> OCI image to <a href="https://github.com/kubernetes/autoscaler/releases/tag/addon-resizer-1.8.23"><code>1.8.23</code></a>. (<a href="https://redirect.github.com/kubernetes-sigs/metrics-server/pull/1626">#1626</a>) <em><a href="https://github.com/stevehipwell"><code>@​stevehipwell</code></a></em></li>
+                <li>Update the <em>Metrics Server</em> OCI image to <a href="https://github.com/kubernetes-sigs/metrics-server/releases/tag/v0.8.0"><code>0.8.0</code></a>. (<a href="https://redirect.github.com/kubernetes-sigs/metrics-server/pull/1683">#1683</a>) <em><a href="https://github.com/stevehipwell"><code>@​stevehipwell</code></a></em></li>
+                </ul>
+                <h2>metrics-server-helm-chart-3.12.2</h2>
+                <p>No release notes provided.</p>
+                <h2>metrics-server-helm-chart-3.12.1</h2>
+                <p>No release notes provided.</p>
+                <h2>metrics-server-helm-chart-3.12.0</h2>
+                <p>No release notes provided.</p>
+                <h2>metrics-server-helm-chart-3.11.0</h2>
+                <p>Metrics Server is a scalable, efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines.</p>
+                <h2>metrics-server-helm-chart-3.10.0</h2>
+                <p>Metrics Server is a scalable, efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines.</p>
+                <h2>metrics-server-helm-chart-3.9.0</h2>
+                <p>Metrics Server is a scalable, efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines.</p>
+                <h2>metrics-server-helm-chart-3.8.4</h2>
+                <p>Metrics Server is a scalable, efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines.</p>
+                <h2>metrics-server-helm-chart-3.8.3</h2>
+                <p>No release notes provided.</p>
+                <h2>metrics-server-helm-chart-3.8.2</h2>
+                <p>No release notes provided.</p>
+                <h2>metrics-server-helm-chart-3.8.1</h2>
+                <!-- raw HTML omitted -->
+                </blockquote>
+                <p>... (truncated)</p>
+                </details>
+                <details>
+                <summary>Commits</summary>
+                <ul>
+                <li>See full diff in <a href="https://github.com/kubernetes-sigs/metrics-server/commits/metrics-server-helm-chart-3.13.1">compare view</a></li>
+                </ul>
+                </details>
+                <br />
             commit-message: |-
                 Bump metrics-server from ^3.0.0 to 3.13.1 in /helm
 
-                Bumps metrics-server from ^3.0.0 to 3.13.1.
+                Bumps [metrics-server](https://github.com/kubernetes-sigs/metrics-server) from ^3.0.0 to 3.13.1.
+                - [Release notes](https://github.com/kubernetes-sigs/metrics-server/releases)
+                - [Changelog](https://github.com/kubernetes-sigs/metrics-server/blob/master/RELEASE.md)
+                - [Commits](https://github.com/kubernetes-sigs/metrics-server/commits/metrics-server-helm-chart-3.13.1)
     - type: mark_as_processed
       expect:
         data:
